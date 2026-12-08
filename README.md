@@ -1,0 +1,2 @@
+# society-rating-
+finite 
